@@ -1,0 +1,25 @@
+SMART MEDICAL ASSISTANT
+KẾ HOẠCH CHĂM SÓC / ĐIỀU TRỊ THAM KHẢO
+Dùng cho mục đích học thuật, không phải chỉ định y tế cá nhân.
+Kết quả AI xếp hạng đầu (chưa xác nhận): Nhồi máu cơ tim
+Triệu chứng: Sốt, Ho
+Diễn tiến thường gặp: Giai đoạn cấp tính và phục hồi kéo dài nhiều tuần–tháng; không có thời hạn cố định
+Chuyên khoa phù hợp: Cấp cứu – Tim mạch
+
+1. PHƯƠNG ÁN ĐIỀU TRỊ CHUNG
+- Cần được nhân viên y tế đánh giá và xử trí tại cơ sở y tế.
+- Điều trị và theo dõi biến chứng theo chỉ định chuyên khoa.
+- Sau khi ổn định, trao đổi kế hoạch phục hồi và chăm sóc tiếp theo.
+
+2. KẾ HOẠCH BAN ĐẦU
+- Giai đoạn đầu: cung cấp thời điểm khởi phát và triệu chứng cho ê-kíp y tế.
+- Khi ổn định: bác sĩ đánh giá đáp ứng, nguy cơ biến chứng và khả năng phục hồi.
+
+3. TÁI KHÁM
+Theo lịch xuất viện hoặc chuyên khoa
+Lịch tái khám được quyết định từ tình trạng thực tế; nếu có dấu hiệu nguy hiểm cấp tính, cần hỗ trợ y tế ngay.
+
+Theo dõi: Đau ngực, khó thở, mệt đột ngột và chỉ số do ê-kíp hướng dẫn.
+Dấu hiệu cần được đánh giá sớm: Đau ngực nghi nhồi máu cơ tim là cấp cứu: gọi 115 ngay, không chờ lịch trong ứng dụng.
+
+Kết quả và lịch này không thay thế khám, chẩn đoán và quyết định điều trị của bác sĩ.
